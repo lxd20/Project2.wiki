@@ -9,6 +9,11 @@ In my evolutionary computation lab, I am not necessarily trying to optimize any 
 
 In my lab, I have an environment represented by a two dimensional array. The environment is then populated by species represented by instances of class objects. The three species are "Plant", "Prey" and "Predator". Only one species can occupy an element in the array at a time. 
 
-![](http://www.ni.com/images/gettingstarted/neutral/lv_struct_7.gif)
+![](http://www.ni.com/images/gettingstarted/neutral/lv_struct_7.gif)  
 
-                            A 2D array with y index going down and x index going across.
+
+A 2D array with y index going down and x index going across.
+
+
+
+
