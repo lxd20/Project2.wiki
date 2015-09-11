@@ -1,4 +1,4 @@
-## What is Evolutionary computation?  
+> ## What is Evolutionary computation?  
 
 This is a problem solving technique that utilizes algorithms based on the principles of biological evolution, such as natural selection and genetic inheritance. In most cases, the coder will attempt to reach a desired end by going through an iterative progress of trial and error, and in each stage the algorithm or population that is being tested on exhibits growth or development due to selection based on success rates.   
 
@@ -12,7 +12,7 @@ In my lab, I have an environment represented by a two dimensional array. The env
 ![](http://www.ni.com/images/gettingstarted/neutral/lv_struct_7.gif)  
 
 
-A 2D array with y index going down and x index going across.
+> A 2D array with y index going down and x index going across.
 
 
 
