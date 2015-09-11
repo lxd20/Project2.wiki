@@ -16,7 +16,7 @@ I chose to represent time in discrete intervals. At each interval a variable "mo
 
 ##What are the different types of species?
 
-* **Plant  **
+* **Plant**     
 A plant is located on the lowest end of the pyramid food chain. In each interval its action is to remain in place or delete itself if it is eaten. It is represented on the array by a light shade of green.     ![](http://i.imgur.com/lT3nhSL.png) 
 
 
