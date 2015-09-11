@@ -16,6 +16,6 @@ I chose to represent time in discrete intervals. At each interval a variable "mo
 
 ##What are the different types of species?
 
-*Plant
+* Plant
 
 
