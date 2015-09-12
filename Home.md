@@ -25,8 +25,11 @@ Preys are located in the middle of the pyramid food chain. In each interval thei
 * **Predator**     
 Predators are located on the top of the pyramid food chain. They have the same actions as a prey, but exhibit some more complex behaviors such as hunting prey. Each individual predator also has a territory in the environment. Like preys, there are two different genders of predators: a male is represented by a dark red shade ![](http://i.imgur.com/QvWv1ys.png), and a female is represented by a light red shade ![](http://i.imgur.com/lxbSQ4E.png). 
 
-How do the three species coexist?
+##How do the three species coexist?
 This lab models a typical food chain containing autotrophs, primary and secondary consumers. The plants automatically regenerate itself after each interval. The preys' survival depends on the amount and distribution of plant resources, and the predators' survival depends on the preys in a similar sense. 
+
+
+Graph to come. 
 
 
 
