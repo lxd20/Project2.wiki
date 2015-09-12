@@ -17,11 +17,12 @@ I chose to represent time in discrete intervals. At each interval a variable "mo
 ##What are the different types of species?
 
 * **Plant**     
-A plant is located on the lowest end of the pyramid food chain. In each interval its action is to remain in place or delete itself. Only preys can eat plants. It is represented on the array by a light shade of green     ![](http://i.imgur.com/lT3nhSL.png). 
+Plants are located on the lowest end of the pyramid food chain. In each interval their action is to remain in place or delete themselves. Only preys can eat plants. They are represented on the array by a light shade of green     ![](http://i.imgur.com/lT3nhSL.png). 
 
 * **Prey**     
-A prey is located in the middle of the pyramid food chain. In each interval its actions include moving to some adjacent location on the array, staying put, eating a plant, or deleting itself. Only a predator can eat a prey. There are two different genders: a male is represented by a dark blue shade ![](http://i.imgur.com/MQfEGas.png), and a female is represented by a light blue shade ![](http://i.imgur.com/fEf5jop.png).
+Preys are located in the middle of the pyramid food chain. In each interval their actions include moving to some adjacent location on the array, staying put, eating a plant, mating or deleting itself. Only predators can eat a preys. There are two different genders: a male is represented by a dark blue shade ![](http://i.imgur.com/MQfEGas.png), and a female is represented by a light blue shade ![](http://i.imgur.com/fEf5jop.png).
 
-
+* **Predator**     
+Predators are located on the top of the pyramid food chain. They have the same actions as a prey, but exhibit some more complex behaviors such as hunting prey. Each individual predator also has a territory in the environment. Like preys, there are two different genders of predators: a male is represented by a dark red shade ![](http://i.imgur.com/QvWv1ys.png), and a female is represented by a light red shade ![](http://i.imgur.com/lxbSQ4E.png). 
 
 Graphs for time interval 
