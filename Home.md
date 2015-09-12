@@ -2,12 +2,12 @@
 
 This is a problem solving technique that utilizes algorithms based on the principles of biological evolution, such as natural selection and genetic inheritance. In most cases, the coder will attempt to reach a desired end by going through an iterative progress of trial and error, and in each stage the algorithm or population that is being tested on exhibits growth or development due to selection based on success rates.   
 
-In my evolutionary computation lab, I am not necessarily trying to optimize any algorithms or machines, but rather attempting to optimize the population of a beneficial mutation. 
+In my evolutionary computation lab, I am not necessarily trying to optimize any algorithms or machines, but rather attempting to optimize the population of a beneficial mutation. In other words, my environment first starts with a population of species that contains normal genes, and through several stages must evolve into a population containing the beneficial mutation. 
 
 
 ##How does my lab work?
 
-In my lab, I have an environment represented by a two dimensional array. The environment is then populated by species represented by instances of class objects. The three species are "Plant", "Prey" and "Predator". Only one species can occupy an element in the array at a time. 
+In my lab, I have an environment represented by a two dimensional array. The environment is then populated by species represented by instances of class objects. The three species are "Plant", "Prey" and "Predator". Multiple species can occupy an element in the array at a time. 
 
 ![](http://www.ni.com/images/gettingstarted/neutral/lv_struct_7.gif)  
 >         A 2D array with y index going down and x index going across.
@@ -24,5 +24,12 @@ Preys are located in the middle of the pyramid food chain. In each interval thei
 
 * **Predator**     
 Predators are located on the top of the pyramid food chain. They have the same actions as a prey, but exhibit some more complex behaviors such as hunting prey. Each individual predator also has a territory in the environment. Like preys, there are two different genders of predators: a male is represented by a dark red shade ![](http://i.imgur.com/QvWv1ys.png), and a female is represented by a light red shade ![](http://i.imgur.com/lxbSQ4E.png). 
+
+How do the three species coexist?
+This lab models a typical food chain containing autotrophs, primary and secondary consumers. The plants automatically regenerate itself after each interval. The preys' survival depends on the amount and distribution of plant resources, and the predators' survival depends on the preys in a similar sense. 
+
+
+
+
 
 Graphs for time interval 
