@@ -12,7 +12,13 @@ In my lab, I have an environment represented by a two dimensional array. The env
 ![](http://www.ni.com/images/gettingstarted/neutral/lv_struct_7.gif)  
 >         A 2D array with y index going down and x index going across.
 
-I chose to represent time in discrete intervals. At each interval a variable "month" value is increased, and during that month, each individual species in the environment does an action. The action that it does depends on the its species type and neighboring species. 
+I chose to represent time in discrete intervals. At each interval a variable "month" value is increased, and during that month, each individual species in the environment does an action. The action depends on the its species type and neighboring species. 
+
+Here is an actual example of my environment:
+
+
+![](http://i.imgur.com/obBYtgR.png)
+
 
 ##What are the different types of species?
 
