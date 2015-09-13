@@ -59,8 +59,7 @@ This set of differential equations is only solvable for certain values of a, b, 
 
 As time continues on, the population of any of the species should not grow indefinitely or die off. As an example, here is a population dynamics graph of one of my models:
 
-![](http://i.imgur.com/y4y6CdP.png)
-
+![](http://i.imgur.com/5YOho99.png)
 
 
 Graph to come. 
