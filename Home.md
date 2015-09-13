@@ -37,7 +37,7 @@ This lab models a typical food chain containing autotrophs, primary and secondar
 ##What is equilibrium?  
 According to the Lotka - Volterra equation for a three-species food chain, the differential equations to model the dynamics of each species is:  
 
-![](http://i.imgur.com/zF7jjrk.png)
+![](http://i.imgur.com/9rCeWvV.png)
 
 in which x', y' and z' are the change in the population of each species with respect to time and a, b, c, d, e, f, and g are constants that affect this change. 
 
