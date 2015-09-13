@@ -56,4 +56,4 @@ Here you can see that the three population lines model the relationships describ
 Upcoming: Analysis of logistic growth and decay of prey and predator. 
 ## Mutations
 
-The first version of this lab features one mutation. More mutations will be developed in later projects. 
+The first version of this lab features one mutation. More mutations will be developed in later projects. Preys with the first beneficial mutation exhibits a predator escape tactics. Because of this, they have a better chance of surviving and reproducing to form offsprings. The mutation is dominant, so only one allele of the mutation is required to express the phenotype. Male preys with this mutation are represented by a dark purple shade ![](http://i.imgur.com/Sc4FJXb.png), and female preys are represented by a light purple shade ![](http://i.imgur.com/qSC9bD8.png).
