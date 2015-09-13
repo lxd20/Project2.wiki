@@ -37,23 +37,15 @@ This lab models a typical food chain containing autotrophs, primary and secondar
 ##What is equilibrium?  
 According to the Lotka - Volterra equation for a three-species food chain, the differential equations to model the dynamics of each species is:  
 
-       x' = ax - by  
-
-       y' = -cy + dxy - eyz  
-
-       z' = -fz + gyz  
+![](http://i.imgur.com/zF7jjrk.png)
 
 in which x', y' and z' are the change in the population of each species with respect to time and a, b, c, d, e, f, and g are constants that affect this change. 
 
 In my experiment, time is not continuous but rather discrete. Also the rate of change in plants is not "ax - by" but rather just "a - by" because I defined plants so that it grows at a constant rate. Therefore the dynamics of my species is:
 
-       x' = a - by  
+http://i.imgur.com/om7ZGC8.png
 
-       y' = -cy + dxy - eyz  
-
-       z' = -fz + gyz  
-
-This set of differential equations is only solvable for certain values of a, b, c, d, e, f, g. For now assume that there are some equations x(t), y(t), and z(t) that models the population of the three species with respect to time. I shall define equilibrium as:
+This set of differential equations is only solvable for certain values of a, b, c, d, e, f, g. Determining these values will be saved for a future development. For now, assume x(t), y(t), and z(t) models the population of the three species with respect to time. I shall define equilibrium as:
 
 ![](http://i.imgur.com/TbafZdG.png)
 
