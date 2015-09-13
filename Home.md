@@ -30,6 +30,9 @@ This lab models a typical food chain containing autotrophs, primary and secondar
 
 
 
+
+
+
 Graph to come. 
 
 
