@@ -43,7 +43,7 @@ in which x', y' and z' are the change in the population of each species with res
 
 In my experiment, time is not continuous but rather discrete. Also the rate of change in plants is not "ax - by" but rather just "a - by" because I defined plants so that it grows at a constant rate. Therefore the dynamics of my species is:
 
-  ![](http://i.imgur.com/om7ZGC8.png)
+![](http://i.imgur.com/om7ZGC8.png)
 
 This set of differential equations is only solvable for certain values of a, b, c, d, e, f, g. Determining these values will be saved for a future development. For now, assume x(t), y(t), and z(t) models the population of the three species with respect to time. I shall define equilibrium as:
 
