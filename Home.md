@@ -14,10 +14,8 @@ In my lab, I have an environment represented by a two dimensional array. The env
 
 I chose to represent time in discrete intervals. At each interval a variable "month" value is increased, and during that month, each individual species in the environment does an action. The action depends on the its species type and neighboring species. 
 
-Here is an actual example of my environment:
-
-
 ![](http://i.imgur.com/obBYtgR.png)
+>         An actual example of my environment.
 
 
 ##What are the different types of species?
