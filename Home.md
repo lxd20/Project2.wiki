@@ -54,3 +54,5 @@ As time continues on, the population of any of the species should not grow indef
 Here you can see that the three population lines model the relationships described by the differential equations of population dynamics fairly accurately. Further observations show that the population is at equilibrium because none of the three species are dying off or growing indefinitely. 
 
 ## Mutations
+
+The first version of this lab features one mutation. More mutations will be developed in later projects. 
