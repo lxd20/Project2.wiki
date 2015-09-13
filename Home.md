@@ -18,7 +18,7 @@ I chose to represent time in discrete intervals. At each interval a variable "mo
 >         An actual example of my environment.
 
 
-##What are the different types of species?
+##Different types of species
 
 * **Plant**     
 Plants are located on the lowest end of the pyramid food chain. In each interval their action is to remain in place or delete themselves. Only preys can eat plants. They are represented on the array by a light shade of green     ![](http://i.imgur.com/lT3nhSL.png). 
@@ -32,7 +32,7 @@ Predators are located on the top of the pyramid food chain. They have the same a
 ##How do the three species coexist?
 This lab models a typical food chain containing autotrophs, primary and secondary consumers. The plants automatically regenerate itself after each interval. The preys' survival depends on the amount and distribution of plant resources, and the predators' survival depends on the preys in a similar sense. As long as the preys and predators have enough food, they will naturally seek mates and reproduce to form offsprings.
 
-##What is equilibrium?  
+##Equilibrium
 According to the Lotka - Volterra equation for a three-species food chain, the differential equations to model the dynamics of each species is:  
 
 ![](http://i.imgur.com/9rCeWvV.png)
@@ -53,8 +53,4 @@ As time continues on, the population of any of the species should not grow indef
 
 Here you can see that the three population lines model the relationships described by the differential equations of population dynamics fairly accurately. Further observations show that the population is at equilibrium because none of the three species are dying off or growing indefinitely. 
 
-
-
-
-
-Graphs for time interval 
+## Mutations
