@@ -29,10 +29,14 @@ Predators are located on the top of the pyramid food chain. They have the same a
 This lab models a typical food chain containing autotrophs, primary and secondary consumers. The plants automatically regenerate itself after each interval. The preys' survival depends on the amount and distribution of plant resources, and the predators' survival depends on the preys in a similar sense. As long as the preys and predators have enough food, they will naturally seek mates and reproduce to form offsprings.
 
 ##What is equilibrium?  
-According to the Lotka - Volterra equation for a three-species food chain, the differential equations to model the dynamics of each species is:
-       x' = ax - by
-       y' = -cy + dxy - eyz
-       z' = -fz + gyz
+According to the Lotka - Volterra equation for a three-species food chain, the differential equations to model the dynamics of each species is:  
+
+       x' = ax - by  
+
+       y' = -cy + dxy - eyz  
+
+       z' = -fz + gyz  
+
 in which x', y' and z' are the change in the population of each species with respect to time and a, b, c, d, e, f, and g are constants that affect this change. 
 
 
