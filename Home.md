@@ -39,6 +39,16 @@ According to the Lotka - Volterra equation for a three-species food chain, the d
 
 in which x', y' and z' are the change in the population of each species with respect to time and a, b, c, d, e, f, and g are constants that affect this change. 
 
+In my experiment time is not continuous but rather discrete. Also the rate of change in plants in my environment is not "ax - by" but rather just "a - by" because I defined plants so that it grows at a constant rate. Therefore the dynamics of my species is:
+
+       x' = a - by  
+
+       y' = -cy + dxy - eyz  
+
+       z' = -fz + gyz  
+
+
+
 
 
 
