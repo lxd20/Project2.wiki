@@ -62,10 +62,13 @@ The first version of this lab features one mutation. More mutations will be deve
 One way to determine the effectiveness of this mutation is to run simulations in my lab and calculate the fitness of it relative to a normal gene. A trial might look something like this: 
 
 ![](http://i.imgur.com/rwXNZEi.png)
+> Mutated and normal preys in one environment.
 
-
+The two variations of prey might seem like they are coexisting right now, but the normal gene pool will eventually die out. To understand why we must examine the fitness of the two genes:
 
 ![](http://i.imgur.com/JlPCpfu.png)
+> Fitness of mutated vs. normal prey. 
 
+In evolution, Relative Fitness = Reproduction Rate X Survival Rate. The mutated preys have an average relative fitness of 1.00 which is 11.1% higher than the .90 relative fitness of preys with normal genes. This difference might not seem too much, but in population genetics, slight differences can lead to big changes over long periods of time. 
 
 ![](http://i.imgur.com/AnhYIQH.png)
