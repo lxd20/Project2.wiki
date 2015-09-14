@@ -47,6 +47,12 @@ This set of differential equations is only solvable for certain values of a, b, 
 
 ![](http://i.imgur.com/TbafZdG.png)
 
+Whether or not my environment can sustain equilibrium depends on different factors such as reproduction rates of the different species. I implemented a set of sliders in my lab that will allow me to adjust these variables: 
+
+![](http://i.imgur.com/HUpilmW.png)
+>         Food Spawn rate adjusts the spawn rate of plants, Prey and Predator Mate Probability adjusts the reproduction rate.
+
+
 As time continues on, the population of any of the species should not grow indefinitely or die off. As an example, here is a population dynamics graph of one of my models:
 
 ![](http://i.imgur.com/5YOho99.png)
