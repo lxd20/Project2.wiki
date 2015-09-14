@@ -53,7 +53,11 @@ As time continues on, the population of any of the species should not grow indef
 
 Here you can see that the three population lines model the relationships described by the differential equations of population dynamics fairly accurately. Further observations show that the population is at equilibrium because none of the three species are dying off or growing indefinitely. 
 
+
 Upcoming: Analysis of logistic growth and decay of prey and predator. 
 ## Mutations
 
-The first version of this lab features one mutation. More mutations will be developed in later projects. Preys with the first beneficial mutation exhibits a predator escape tactics. Because of this, they have a better chance of surviving and reproducing to form offsprings. The mutation is dominant, so only one allele of the mutation is required to express the phenotype. Male preys with this mutation are represented by a dark purple shade ![](http://i.imgur.com/Sc4FJXb.png), and female preys are represented by a light purple shade ![](http://i.imgur.com/qSC9bD8.png).
+The first version of this lab features one mutation. More mutations will be developed in later projects. Preys with the first beneficial mutation exhibits a predator escape tactic. Because of this, they have a better chance of surviving and reproducing to form offsprings. The mutation is dominant, so only one allele of the mutation is required to express the phenotype. Male preys with this mutation are represented by a dark purple shade ![](http://i.imgur.com/Sc4FJXb.png), and female preys are represented by a light purple shade ![](http://i.imgur.com/qSC9bD8.png). 
+
+One way to determine the effectiveness of this mutation is to run simulations in my lab and calculate the fitness of it relative to a normal gene. A trial might look something like this: 
+
