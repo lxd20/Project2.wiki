@@ -61,3 +61,5 @@ The first version of this lab features one mutation. More mutations will be deve
 
 One way to determine the effectiveness of this mutation is to run simulations in my lab and calculate the fitness of it relative to a normal gene. A trial might look something like this: 
 
+![](http://i.imgur.com/rwXNZEi.png)
+
