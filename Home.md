@@ -63,3 +63,9 @@ One way to determine the effectiveness of this mutation is to run simulations in
 
 ![](http://i.imgur.com/rwXNZEi.png)
 
+
+
+![](http://i.imgur.com/JlPCpfu.png)
+
+
+![](http://i.imgur.com/AnhYIQH.png)
