@@ -72,4 +72,5 @@ The two variations of prey might seem like they are coexisting right now, but th
 In evolution, fitness = reproduction rate X survival Rate. Relative fitness is calculated by modifying the ratio to be something of the form 1 to x. The mutated preys have an average relative fitness of 1.00 which is 11.1% higher than the .90 relative fitness of preys with normal genes. This difference might not seem too much, but in population genetics, slight differences can lead to big changes over long periods of time. 
 
 The following tables provide more information about the percentage of mutated alleles in the population, death rates, and population size at that instance.
+
 ![](http://i.imgur.com/AnhYIQH.png)
